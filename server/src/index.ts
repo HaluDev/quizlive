@@ -1,9 +1,9 @@
 import express, { Express } from "express";
 import cors, { CorsOptions } from "cors"
 
-import { env } from "./config/env.js";
+import { env } from "@/config/env.js";
 
-import rootRouter from "./routes/v1/index.js"
+import rootRouter from "@/routes/v1/index.js"
 
 const corsOptions: CorsOptions = {
     origin: (origin, callback) => {
