@@ -7,7 +7,7 @@ import rootRouter from "@/routes/v1/index.js"
 
 const corsOptions: CorsOptions = {
     origin: (origin, callback) => {
-        if (!origin || env.CLIENT_URL.includes(origin)) {
+        if (!origin || env.CLIENT_URL === origin) {
             callback(null, true)
         } else {
             callback(new Error("Bị chặn bởi CORS"))
